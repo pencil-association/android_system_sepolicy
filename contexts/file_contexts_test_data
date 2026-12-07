@@ -1427,6 +1427,9 @@
 /mnt/scratch_ota_metadata_super/ota/snapshots                     ota_metadata_file
 
 /system/bin/check_dynamic_partitions                              postinstall_exec
+/system/bin/backuptool_ab.functions                               postinstall_exec
+/system/bin/backuptool_ab.sh                                      postinstall_exec
+/system/bin/backuptool_postinstall.sh                             postinstall_exec
 /product/bin/check_dynamic_partitions                             postinstall_exec
 /system/bin/otapreopt_script                                      postinstall_exec
 /product/bin/otapreopt_script                                     postinstall_exec
